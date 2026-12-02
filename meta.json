@@ -1,0 +1,33 @@
+{
+ "id": "w190",
+ "repo": "kojosogahi",
+ "repository": "https://github.com/boku-kai/kojosogahi",
+ "title": "孝女曹娥碑",
+ "writer": "王羲之",
+ "script": "楷書",
+ "era": "晋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 378,
+  "books": [
+   {
+    "book": "宋拓晋唐小楷 孝女曹娥碑 (1932 年の複製)",
+    "year": "1932",
+    "source": "https://dl.ndl.go.jp/pid/1192938",
+    "holder": "国立国会図書館",
+    "count": 378,
+    "scripts": {
+     "楷書": 378
+    }
+   }
+  ]
+ }
+}
